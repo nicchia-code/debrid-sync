@@ -1,0 +1,4 @@
+version: 1
+skill_dirs:
+  - .agents/skills
+agents_file: AGENTS.md

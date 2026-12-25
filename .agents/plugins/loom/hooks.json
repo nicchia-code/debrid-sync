@@ -1,0 +1,25 @@
+{
+  "loom-compass": {
+    "PreInvocation": [
+      {
+        "command": "loom hook pre-invocation --harness agy",
+        "timeout": 5,
+        "type": "command"
+      }
+    ]
+  },
+  "loom-post-edit": {
+    "PostToolUse": [
+      {
+        "hooks": [
+          {
+            "command": "loom hook post-tool-use --harness agy",
+            "timeout": 5,
+            "type": "command"
+          }
+        ],
+        "matcher": "edit_file|write_file"
+      }
+    ]
+  }
+}

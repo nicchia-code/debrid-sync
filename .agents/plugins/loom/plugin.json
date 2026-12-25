@@ -1,0 +1,5 @@
+{
+  "description": "Zero-bootstrap AST code index, hierarchical requirements tree, symbol-anchored flows, and optional System 1 (Jev) Context Compiler.",
+  "name": "loom",
+  "version": "2.0.0"
+}

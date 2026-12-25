@@ -1,0 +1,19 @@
+# Binaries
+/debrid-sync
+/magicsync
+/bin/
+*.exe
+*.out
+*.test
+
+# Partial downloads
+*.part
+
+# Local env files
+.env
+.env.local
+
+# IDE
+.vscode/
+.idea/
+.loom/cache/
